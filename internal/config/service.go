@@ -163,7 +163,9 @@ func PrepareAppCfg(ctx context.Context,
 	}
 
 	appCfgPreparerSrv := commonConfig.NewConfigManager(errFmtSvc)
-	appConfig := &Config{}
+	appConfig := &Config{
+		commandCfgSvc: commandCfg,
+	}
 
 	err = appCfgPreparerSrv.PrepareTo(appConfig).With(baseCfg,
 		loggerCfg, vaultSecretSvc, commandCfg).Do(ctx)
