@@ -1,5 +1,13 @@
 # Change Log
 
+## [v0.0.7] - 05.05.2025
+### Fixed
+* Fixed bug with missing `Prepare` method. If `Prepare` method is not declared.
+### Changed
+* Bump common-lib-* versions:
+  * bc-wallet-common-lib-config v0.0.9
+  * bc-wallet-common-lib-vault v0.0.22
+
 ## [v0.0.6] - 11.03.2025
 ### Added
 * Added Helm Job chart
