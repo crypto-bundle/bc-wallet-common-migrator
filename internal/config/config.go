@@ -66,6 +66,10 @@ func (c *Config) GetCommandEnvPath() *string {
 	return c.commandCfgSvc.GetCommandEnvPath()
 }
 
+func (c *Config) Prepare() error {
+	return nil
+}
+
 func (c *Config) PrepareWith(dependentCfgList ...interface{}) error {
 	for _, cfgSrv := range dependentCfgList {
 		switch castedDep := cfgSrv.(type) {
