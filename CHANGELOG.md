@@ -1,5 +1,9 @@
 # Change Log
 
+## [Unreleased]
+### Changed
+* Migrated the linting configuration to golangci-lint v2
+
 ## [v0.0.7] - 05.05.2025
 ### Fixed
 * Fixed bug with missing `Prepare` method. If `Prepare` method is not declared.
