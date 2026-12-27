@@ -1,6 +1,6 @@
 # Change Log
 
-## [Unreleased]
+## [v0.0.8] - 27.12.2026
 ### Changed
 * Migrated the linting configuration to golangci-lint v2
 
